@@ -164,6 +164,12 @@
             {
               selector: ".research-cfp-link-card",
               multiHtml: [
+                "<p class=\"event-feature-date\">2027年1月9日 · 香港科技大学（香港）</p>" +
+                  "<h3 class=\"event-feature-title\">海报征集：Construction Robotics For Future Site</h3>" +
+                  "<p class=\"event-feature-text\"><strong>PLUS Seminar 2027</strong> 诚邀建筑机器人、自动化、数字孪生、具身智能、人机协作及相关方向的研究海报，最多遴选 10 份。本次为期一天的线下研讨会汇聚研究者、业界人士与学生，探讨未来建筑工地的机器人技术，并在午餐与茶歇期间开展海报展示与交流。</p>" +
+                  "<p class=\"research-cfp-meta\"><strong>提交截止：</strong>2026年12月20日</p>" +
+                  "<p class=\"research-cfp-meta\">请在免费注册时注明海报展示意向。具体提交说明将随最终议程公布。</p>" +
+                  "<p class=\"research-cfp-website\">活动网站：plusseminar2027.hkust.edu.hk</p>",
                 "<p class=\"event-feature-date\">2026年5月29日 · 英国</p>" +
                   "<h3 class=\"event-feature-title\">海报征集：Towards Edge Intelligence</h3>" +
                   "<p class=\"event-feature-text\"><strong>首届 Towards Edge Intelligence Seminar</strong> 由布里斯托大学与香港科技大学（广州）联合主办，诚邀博士生分享边缘智能、多智能体系统、感知、计算、通信、无线 AI、联邦学习与网络智能等相关研究。</p>" +
@@ -175,6 +181,16 @@
                   "<p class=\"research-cfp-meta\"><strong>截稿日期：</strong>2026年6月5日</p>" +
                   "<p class=\"research-cfp-website\">工作坊网站：sites.google.com/york.ac.uk/pimrc2026-multi-agent-intel</p>"
               ]
+            },
+            {
+              selector: ".plus-seminar-cfp-image",
+              attrs: {
+                "alt": "PLUS Seminar 2027 官网使用的香港科技大学海滨校园图片"
+              }
+            },
+            {
+              selector: ".plus-seminar-cfp-hint",
+              text: "点击图片查看大图"
             },
             {
               selector: ".research-poster-trigger",
@@ -217,6 +233,30 @@
             {
               selector: ".research-poster-tool-reset",
               text: "重置"
+            },
+            {
+              selector: "#plus-seminar-2027-cfp .research-poster-trigger",
+              attrs: {
+                "aria-label": "打开 PLUS Seminar 2027 校园图片"
+              }
+            },
+            {
+              selector: "#plusSeminarCfpModal",
+              attrs: {
+                "aria-label": "PLUS Seminar 2027 校园图片预览"
+              }
+            },
+            {
+              selector: "#plusSeminarCfpModal .research-poster-close",
+              attrs: {
+                "aria-label": "关闭图片预览"
+              }
+            },
+            {
+              selector: "#plusSeminarCfpModal .research-poster-toolbar",
+              attrs: {
+                "aria-label": "图片缩放控制"
+              }
             },
             {
               selector: ".research-publications .publication-stat-label",
