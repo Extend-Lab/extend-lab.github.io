@@ -65,15 +65,15 @@
       categoryLabel: "Publication",
       categoryLabelZh: "论文动态",
       title: "Paper Accepted by IEEE GLOBECOM 2026",
-      titleZh: "Sixi Cheng 的多智能体协作通信论文被 IEEE GLOBECOM 2026 接收",
+      titleZh: "成思希的多智能体协作通信论文被 IEEE GLOBECOM 2026 接收",
       bodyHtml:
         "<strong>Ms. Sixi Cheng</strong>, an EXTEND Lab alumna and currently a PhD student at the Singapore University of Technology and Design (SUTD), Singapore, co-authored the paper Learn DAG-Based Coordination for Task-Oriented Communications in Multi-Agent Reinforcement Learning, which was accepted by IEEE GLOBECOM 2026 on <strong>3 October 2026</strong>. This paper is the conference version of her research conducted at EXTEND Lab.",
       bodyHtmlZh:
-        "<strong>Sixi Cheng</strong>，EXTEND Lab 校友、现为新加坡科技设计大学（SUTD）博士生，其合作论文 Learn DAG-Based Coordination for Task-Oriented Communications in Multi-Agent Reinforcement Learning 于 <strong>2026 年 10 月 3 日</strong>被 IEEE GLOBECOM 2026 接收。该论文是她在 EXTEND Lab 开展的研究工作的会议版本。",
+        "<strong>成思希</strong>，EXTEND Lab 校友、现为新加坡科技设计大学（SUTD）博士生，其合作论文 Learn DAG-Based Coordination for Task-Oriented Communications in Multi-Agent Reinforcement Learning 于 <strong>2026 年 10 月 3 日</strong>被 IEEE GLOBECOM 2026 接收。该论文是她在 EXTEND Lab 开展的研究工作的会议版本。",
       summaryHtml:
         "<strong>Ms. Sixi Cheng</strong>'s collaborative paper on DAG-based coordination for task-oriented communications was accepted by IEEE GLOBECOM 2026. It is the conference version of her research at EXTEND Lab.",
       summaryHtmlZh:
-        "<strong>Sixi Cheng</strong>关于面向任务通信的 DAG 协作学习的合作论文被 IEEE GLOBECOM 2026 接收，是她在 EXTEND Lab 研究工作的会议版本。",
+        "<strong>成思希</strong>关于面向任务通信的 DAG 协作学习的合作论文被 IEEE GLOBECOM 2026 接收，是她在 EXTEND Lab 研究工作的会议版本。",
       displayDate: "3 Oct 2026",
       displayDateZh: "2026年10月3日",
       sortDate: "2026-10-03",
@@ -91,7 +91,7 @@
       searchText:
         "sixi cheng ieee globecom 2026 learn dag-based coordination for task-oriented communications in multi-agent reinforcement learning accepted october 3 2026 extend lab alumna alumnus phd singapore university of technology and design sutd conference version",
       searchTextZh:
-        "Sixi Cheng IEEE GLOBECOM 2026 DAG 协作 面向任务通信 多智能体强化学习 论文 接收 2026年10月3日 EXTEND Lab 校友 新加坡科技设计大学 SUTD 博士 会议版本"
+        "成思希 IEEE GLOBECOM 2026 DAG 协作 面向任务通信 多智能体强化学习 论文 接收 2026年10月3日 EXTEND Lab 校友 新加坡科技设计大学 SUTD 博士 会议版本"
     },
     {
       id: "news-publication-tmlcn-xinren-accepted-2026",
@@ -504,6 +504,65 @@
 
   const EVENT_ITEMS = [
     {
+      id: "event-globecom-2026-alumni-presentations",
+      type: "event",
+      category: "recent-activity",
+      categoryLabel: "Recent Activity",
+      categoryLabelZh: "近期活动",
+      title: "EXTEND Lab Alumni Present at IEEE GLOBECOM 2026 in Macau",
+      titleZh: "EXTEND Lab 校友在澳门 IEEE GLOBECOM 2026 作论文报告",
+      bodyHtml:
+        "EXTEND Lab alumni Mr. Chen Shang and Ms. Sixi Cheng attended IEEE GLOBECOM 2026 in Macau to present research they each conducted at EXTEND Lab. On 7 December, Sixi Cheng presented Learn DAG-Based Coordination for Task-Oriented Communications in Multi-Agent Reinforcement Learning. On 8 December, Chen Shang presented Robust Beam Prediction for V2X Networks with Multi-Modal Sensing.",
+      bodyHtmlZh:
+        "EXTEND Lab 校友商晨（Chen Shang）与成思希赴澳门参加 IEEE GLOBECOM 2026，分别宣讲各自在 EXTEND Lab 开展的研究成果。12 月 7 日，成思希报告论文 Learn DAG-Based Coordination for Task-Oriented Communications in Multi-Agent Reinforcement Learning；12 月 8 日，商晨报告论文 Robust Beam Prediction for V2X Networks with Multi-Modal Sensing。",
+      summaryHtml:
+        "Chen Shang and Sixi Cheng presented their respective research from EXTEND Lab at IEEE GLOBECOM 2026 in Macau.",
+      summaryHtmlZh:
+        "商晨与成思希在澳门 IEEE GLOBECOM 2026 分别宣讲各自在 EXTEND Lab 开展的研究成果。",
+      displayDate: "7–8 Dec 2026",
+      displayDateZh: "2026年12月7–8日",
+      sortDate: "2026-12-08",
+      galleryPreview: {
+        modalId: "globecom2026AlumniGalleryModal",
+        hint: "Open photo gallery",
+        hintZh: "打开照片墙"
+      },
+      images: [
+        {
+          src: "./assets/events/globecom-2026/sixi-chen-group.jpg",
+          alt: "Sixi Cheng and Chen Shang at IEEE GLOBECOM 2026 in Macau",
+          altZh: "成思希与商晨在澳门 IEEE GLOBECOM 2026 合影"
+        }
+      ],
+      galleryImages: [
+        {
+          src: "./assets/events/globecom-2026/sixi-chen-group.jpg",
+          alt: "Sixi Cheng and Chen Shang at IEEE GLOBECOM 2026 in Macau",
+          altZh: "成思希与商晨在澳门 IEEE GLOBECOM 2026 合影",
+          caption: "EXTEND Lab alumni Sixi Cheng and Chen Shang at IEEE GLOBECOM 2026 in Macau.",
+          captionZh: "EXTEND Lab 校友成思希与商晨在澳门 IEEE GLOBECOM 2026 合影。"
+        },
+        {
+          src: "./assets/events/globecom-2026/sixi-presenting-title.jpg",
+          alt: "Sixi Cheng presenting her paper on DAG-based coordination at IEEE GLOBECOM 2026",
+          altZh: "成思希在 IEEE GLOBECOM 2026 宣讲基于 DAG 的协作学习论文",
+          caption: "Sixi Cheng presenting Learn DAG-Based Coordination for Task-Oriented Communications in Multi-Agent Reinforcement Learning on 7 December 2026.",
+          captionZh: "2026 年 12 月 7 日，成思希宣讲论文 Learn DAG-Based Coordination for Task-Oriented Communications in Multi-Agent Reinforcement Learning。"
+        },
+        {
+          src: "./assets/events/globecom-2026/sixi-presenting-research.jpg",
+          alt: "Sixi Cheng explaining multi-agent coordination research at IEEE GLOBECOM 2026",
+          altZh: "成思希在 IEEE GLOBECOM 2026 介绍多智能体协作研究",
+          caption: "Sixi Cheng presenting her EXTEND Lab research on DAG-based coordination for task-oriented communications.",
+          captionZh: "成思希分享她在 EXTEND Lab 开展的面向任务通信的 DAG 协作学习研究。"
+        }
+      ],
+      searchText:
+        "IEEE GLOBECOM 2026 Macau Macao alumni Chen Shang Sixi Cheng December 7 8 Robust Beam Prediction V2X Networks Multi-Modal Sensing Learn DAG-Based Coordination Task-Oriented Communications Multi-Agent Reinforcement Learning paper presentations",
+      searchTextZh:
+        "IEEE GLOBECOM 2026 澳门 校友 商晨 Chen Shang 成思希 12月7日 12月8日 论文 报告 多模态 感知 V2X 波束预测 DAG 协作 面向任务通信 多智能体强化学习"
+    },
+    {
       id: "event-nus-cognition-x-lab-visit-2026",
       type: "event",
       category: "recent-activity",
@@ -667,7 +726,7 @@
       bodyHtml:
         "On 4 September 2026, EXTEND Lab and Dr. Hongyu Li visited Prof. Jihong Park and his lab at the Singapore University of Technology and Design (SUTD). The group reunited with EXTEND alumna Ms. Sixi Cheng, now a PhD student with Prof. Park, and met Dr. Zhouyou Gu. Prof. Park introduced projects spanning AI-RAN, large language model deployment, and world models. The discussion explored research directions combining AI agents and multi-agent reinforcement learning.",
       bodyHtmlZh:
-        "2026 年 9 月 4 日，EXTEND Lab 与 Hongyu Li 博士访问新加坡科技设计大学（SUTD）Jihong Park 教授的实验室。团队与正在 Park 教授课题组攻读博士学位的 EXTEND 校友 Sixi Cheng 重聚，并与 Zhouyou Gu 博士交流。Park 教授介绍了涵盖 AI-RAN、大语言模型部署与世界模型的多项研究，双方还探讨了结合 AI Agent 与多智能体强化学习的研究方向。",
+        "2026 年 9 月 4 日，EXTEND Lab 与 Hongyu Li 博士访问新加坡科技设计大学（SUTD）Jihong Park 教授的实验室。团队与正在 Park 教授课题组攻读博士学位的 EXTEND 校友成思希重聚，并与 Zhouyou Gu 博士交流。Park 教授介绍了涵盖 AI-RAN、大语言模型部署与世界模型的多项研究，双方还探讨了结合 AI Agent 与多智能体强化学习的研究方向。",
       summaryHtml:
         "EXTEND Lab visited Prof. Jihong Park's group at SUTD to discuss AI-RAN, LLM deployment, world models, AI agents, and multi-agent reinforcement learning.",
       summaryHtmlZh:
@@ -684,16 +743,16 @@
         {
           src: "./assets/events/sutd-visit-2026/group-photo.jpg",
           alt: "Sixi Cheng, Zhouyou Gu, Jihong Park, Jiadong Yu, Hongyu Li, Ziru Zhang, Xuling Zhang, and Xinren Zhang at SUTD",
-          altZh: "Sixi Cheng、Zhouyou Gu、Jihong Park、于佳冬、Hongyu Li、张子儒、张栩棱与张馨仁在 SUTD 合影"
+          altZh: "成思希、Zhouyou Gu、Jihong Park、于佳冬、Hongyu Li、张子儒、张栩棱与张馨仁在 SUTD 合影"
         }
       ],
       galleryImages: [
         {
           src: "./assets/events/sutd-visit-2026/group-photo.jpg",
           alt: "Sixi Cheng, Zhouyou Gu, Jihong Park, Jiadong Yu, Hongyu Li, Ziru Zhang, Xuling Zhang, and Xinren Zhang at SUTD",
-          altZh: "Sixi Cheng、Zhouyou Gu、Jihong Park、于佳冬、Hongyu Li、张子儒、张栩棱与张馨仁在 SUTD 合影",
+          altZh: "成思希、Zhouyou Gu、Jihong Park、于佳冬、Hongyu Li、张子儒、张栩棱与张馨仁在 SUTD 合影",
           caption: "From left to right: Ms. Sixi Cheng, Dr. Zhouyou Gu, Prof. Jihong Park, Dr. Jiadong Yu, Dr. Hongyu Li, Mr. Ziru Zhang, Ms. Xuling Zhang, and Ms. Xinren Zhang.",
-          captionZh: "从左至右：Sixi Cheng、Zhouyou Gu 博士、Jihong Park 教授、于佳冬博士、Hongyu Li 博士、张子儒、张栩棱与张馨仁。"
+          captionZh: "从左至右：成思希、Zhouyou Gu 博士、Jihong Park 教授、于佳冬博士、Hongyu Li 博士、张子儒、张栩棱与张馨仁。"
         },
         {
           src: "./assets/events/sutd-visit-2026/discussion.jpg",
@@ -719,15 +778,15 @@
         {
           src: "./assets/events/sutd-visit-2026/alumni-reunion.jpg",
           alt: "EXTEND Lab members reuniting with alumna Sixi Cheng at SUTD",
-          altZh: "EXTEND Lab 成员在 SUTD 与校友 Sixi Cheng 重聚",
+          altZh: "EXTEND Lab 成员在 SUTD 与校友成思希重聚",
           caption: "EXTEND Lab members reuniting with alumna Sixi Cheng at SUTD.",
-          captionZh: "EXTEND Lab 成员在 SUTD 与校友 Sixi Cheng 重聚。"
+          captionZh: "EXTEND Lab 成员在 SUTD 与校友成思希重聚。"
         }
       ],
       searchText:
         "extend lab visit SUTD singapore university of technology and design jihong park hongyu li sixi cheng zhouyou gu AI-RAN LLM deployment world model AI agents multi-agent reinforcement learning september 4 2026",
       searchTextZh:
-        "EXTEND Lab 新加坡科技设计大学 SUTD Jihong Park Hongyu Li Sixi Cheng Zhouyou Gu AI-RAN 大语言模型 部署 世界模型 AI Agent 多智能体强化学习 2026年9月4日"
+        "EXTEND Lab 新加坡科技设计大学 SUTD Jihong Park Hongyu Li 成思希 Zhouyou Gu AI-RAN 大语言模型 部署 世界模型 AI Agent 多智能体强化学习 2026年9月4日"
     },
     {
       id: "event-tencent-singapore-visit-2026",
@@ -799,7 +858,7 @@
       bodyHtml:
         "On 27 August 2026, Dr. Jiadong Yu, Mr. Ziru Zhang, Ms. Xuling Zhang, and Ms. Jinglian Ouyang visited POCO in Huizhou. Mr. Wenbo Cai from industry partner Guangdong Quanzhun Intelligent Technology Co., Ltd. led a site tour, during which the group examined the company's quality inspection equipment. The visit concluded with a discussion of potential research directions for EXTEND Lab.",
       bodyHtmlZh:
-        "2026 年 8 月 27 日，于佳冬博士、张子儒、张栩棱与 Jinglian Ouyang 走访惠州 POCO。产业合作伙伴广东泉准智能科技有限公司的 Wenbo Cai 带领团队参观现场，并重点了解企业的质量检测设备。访问最后，双方讨论了 EXTEND Lab 可进一步探索的潜在研究方向。",
+        "2026 年 8 月 27 日，于佳冬博士、张子儒、张栩棱与欧阳静莲走访惠州 POCO。产业合作伙伴广东泉准智能科技有限公司的 Wenbo Cai 带领团队参观现场，并重点了解企业的质量检测设备。访问最后，双方讨论了 EXTEND Lab 可进一步探索的潜在研究方向。",
       summaryHtml:
         "EXTEND Lab visited POCO in Huizhou, examined quality inspection equipment, and discussed potential research directions with industry partner Guangdong Quanzhun Intelligent Technology Co., Ltd.",
       summaryHtmlZh:
@@ -817,7 +876,7 @@
       searchText:
         "extend lab visit POCO Huizhou jiadong yu ziru zhang xuling zhang jinglian ouyang wenbo cai Guangdong Quanzhun Intelligent Technology quality inspection equipment research directions august 27 2026",
       searchTextZh:
-        "EXTEND Lab 惠州 POCO 于佳冬 张子儒 张栩棱 Jinglian Ouyang Wenbo Cai 广东泉准智能科技有限公司 质量检测设备 研究方向 2026年8月27日"
+        "EXTEND Lab 惠州 POCO 于佳冬 张子儒 张栩棱 欧阳静莲 Wenbo Cai 广东泉准智能科技有限公司 质量检测设备 研究方向 2026年8月27日"
     },
     {
       id: "event-guanghui-vla-evolution",
@@ -1626,7 +1685,7 @@
       category: "People",
       categoryZh: "成员",
       text: "jiadong yu hao xiong xinren zhang jianing zheng yulong zhang guanghui song guangzhi zhu jinglian ouyang chun zhan research assistant world models diffusion models human agent collaboration nianfu wang rongqi lu phd mphil msc visiting students huawei",
-      textZh: "于佳冬 熊浩 张馨仁 郑佳宁 张育龙 张子儒 张栩棱 李佳乐 宋光辉 朱光智 Jinglian Ouyang Chun Zhan 研究助理 世界模型 扩散模型 人类与智能体协作 王年福 陆荣琦 博士生 硕士 访问学生 华为"
+      textZh: "于佳冬 熊浩 张馨仁 郑佳宁 张育龙 张子儒 张栩棱 李佳乐 宋光辉 朱光智 欧阳静莲 詹纯 研究助理 世界模型 扩散模型 人类与智能体协作 王年福 陆荣琦 博士生 硕士 访问学生 华为"
     },
     {
       title: "Research Publications",

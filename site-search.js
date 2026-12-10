@@ -123,7 +123,7 @@ const FALLBACK_SEARCH_INDEX = [
     category: "People",
     categoryZh: "成员",
     text: "jiadong yu hao xiong xinren zhang jianing zheng yulong zhang guangzhi zhu jinglian ouyang chun zhan research assistant world models diffusion models human agent collaboration nianfu wang phd mphil visiting students",
-    textZh: "于佳冬 熊浩 张馨仁 郑佳宁 张育龙 张子儒 张栩棱 李佳乐 朱光智 Jinglian Ouyang Chun Zhan 研究助理 世界模型 扩散模型 人类与智能体协作 王年福 博士生 硕士 访问学生"
+    textZh: "于佳冬 熊浩 张馨仁 郑佳宁 张育龙 张子儒 张栩棱 李佳乐 朱光智 欧阳静莲 詹纯 研究助理 世界模型 扩散模型 人类与智能体协作 王年福 博士生 硕士 访问学生"
   },
   {
     title: "Research Publications",

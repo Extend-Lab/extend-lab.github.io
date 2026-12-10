@@ -341,10 +341,10 @@
                 "<h3>李佳乐</h3><p><span class=\"person-role-line\">博士生</span><span class=\"person-role-line\">2025年秋季至今</span></p>",
                 "<h3>宋光辉</h3><p><span class=\"person-role-line\">博士生</span><span class=\"person-role-line\">2026年秋季至今</span></p>",
                 "<h3>朱光智</h3><p>硕士研究生</p>",
-                "<h3>Jinglian Ouyang</h3><p>硕士研究生</p>",
+                "<h3>欧阳静莲</h3><p>硕士研究生</p>",
                 "<h3>王年福</h3><p>来自哈尔滨工业大学（深圳）与鹏城实验室的访问博士生</p>",
                 "<h3>陆荣琦</h3><p><span class=\"person-role-line\">研究助理</span><span class=\"person-role-line\">在华为工作</span></p>",
-                "<h3>Chun Zhan</h3><p>研究助理</p>"
+                "<h3>詹纯</h3><p>研究助理</p>"
               ]
             },
             {
