@@ -1,6 +1,39 @@
 (function () {
   const NEWS_ITEMS = [
     {
+      id: "news-publication-tmlcn-sixi-accepted-2026",
+      type: "news",
+      category: "publication",
+      categoryLabel: "Publication",
+      categoryLabelZh: "论文动态",
+      title: "Sixi Cheng’s Paper Accepted by IEEE TMLCN",
+      titleZh: "成思希的多智能体协作论文被 IEEE TMLCN 接收",
+      bodyHtml:
+        "On <strong>14 December 2026</strong>, IEEE Transactions on Machine Learning in Communications and Networking accepted <strong>Ms. Sixi Cheng</strong>’s paper, Task-Oriented Coordination via Directed Acyclic Graphs for Communication-Efficient Cooperative Multi-Agent Systems. The paper is the journal version of her research at EXTEND Lab.",
+      bodyHtmlZh:
+        "<strong>成思希</strong>的论文 Task-Oriented Coordination via Directed Acyclic Graphs for Communication-Efficient Cooperative Multi-Agent Systems 于 <strong>2026 年 12 月 14 日</strong>被 IEEE Transactions on Machine Learning in Communications and Networking 接收。该论文是她在 EXTEND Lab 所做研究的期刊版。",
+      summaryHtml:
+        "At EXTEND Lab, <strong>Ms. Sixi Cheng</strong> studied how directed acyclic graphs can help agents coordinate with less communication. IEEE TMLCN accepted the journal version of this work.",
+      summaryHtmlZh:
+        "<strong>成思希</strong>在 EXTEND Lab 研究如何利用有向无环图降低多智能体协作中的通信开销。该研究的期刊版已被 IEEE TMLCN 接收。",
+      displayDate: "14 Dec 2026",
+      displayDateZh: "2026年12月14日",
+      sortDate: "2026-12-14",
+      homepageVisual: {
+        type: "art-image",
+        src: "./assets/news/tmlcn-xinren-accepted-2026.jpg",
+        alt: "IEEE Transactions on Machine Learning in Communications and Networking journal graphic",
+        altZh: "IEEE Transactions on Machine Learning in Communications and Networking 期刊图示"
+      },
+      image: {
+        src: "./assets/news/tmlcn-xinren-accepted-2026.jpg",
+        alt: "IEEE Transactions on Machine Learning in Communications and Networking journal graphic",
+        altZh: "IEEE Transactions on Machine Learning in Communications and Networking 期刊图示"
+      },
+      searchText: "sixi cheng ieee tmlcn dag dags journal version accepted december 14 2026",
+      searchTextZh: "成思希 IEEE TMLCN 有向无环图 面向任务的协调 多智能体协作 通信效率 期刊版 接收 2026年12月14日"
+    },
+    {
       "id": "news-publication-wcl-jianing-accepted-2026",
       "type": "news",
       "category": "publication",

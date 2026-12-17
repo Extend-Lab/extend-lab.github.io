@@ -1,5 +1,14 @@
 const FALLBACK_SEARCH_INDEX = [
   {
+    title: "News: Sixi Cheng’s Paper Accepted by IEEE TMLCN",
+    titleZh: "动态：成思希的多智能体协作论文被 IEEE TMLCN 接收",
+    url: "news/#news-publication-tmlcn-sixi-accepted-2026",
+    category: "News",
+    categoryZh: "动态",
+    text: "sixi cheng ieee transactions on machine learning in communications and networking tmlcn task-oriented coordination via directed acyclic graphs for communication-efficient cooperative multi-agent systems dag journal version extend lab accepted december 14 2026",
+    textZh: "成思希 IEEE TMLCN 有向无环图 面向任务的协调 多智能体协作 通信效率 EXTEND Lab 期刊版 接收 2026年12月14日"
+  },
+  {
     "title": "News: Jianing Zheng — IEEE WCL Paper Accepted",
     "titleZh": "动态：Jianing Zheng 的 IEEE WCL 论文接收",
     "url": "news/#news-publication-wcl-jianing-accepted-2026",
