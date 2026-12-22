@@ -329,35 +329,6 @@
         "郑佳宁 ICC 2026 学生差旅资助 6G 群体学习 个性化 能效 格拉斯哥 2026年5月25日"
     },
     {
-      id: "news-publication-tmlcn",
-      type: "news",
-      category: "publication",
-      categoryLabel: "Publication",
-      categoryLabelZh: "论文动态",
-      title: "Major Revision for Multi-Agent Communication Learning Paper",
-      titleZh: "多智能体通信学习论文获得大修",
-      bodyHtml:
-        "<strong>Ms. Xinren Zhang</strong> received a major revision decision for Learning Efficient Communication Protocols for Multi-Agent Reinforcement Learning from IEEE Transactions on Machine Learning in Communications and Networking.",
-      bodyHtmlZh:
-        "<strong>张馨仁</strong>的论文 Learning Efficient Communication Protocols for Multi-Agent Reinforcement Learning 在 IEEE Transactions on Machine Learning in Communications and Networking 获得大修意见。",
-      summaryHtml:
-        "<strong>Ms. Xinren Zhang</strong> received a major revision for a paper on efficient communication protocols in multi-agent reinforcement learning.",
-      summaryHtmlZh:
-        "<strong>张馨仁</strong>关于多智能体强化学习高效通信协议的论文获得大修。",
-      displayDate: "Mar 2026",
-      displayDateZh: "2026年3月",
-      sortDate: "2026-03-12",
-      image: {
-        src: "./assets/news/TMLCN.jpg",
-        alt: "IEEE Transactions on Machine Learning in Communications and Networking journal graphic",
-        altZh: "IEEE Transactions on Machine Learning in Communications and Networking 期刊图示"
-      },
-      searchText:
-        "xinren zhang machine learning in communications and networking major revision multi-agent communication protocols reinforcement learning",
-      searchTextZh:
-        "张馨仁 大修 多智能体 通信协议 强化学习 TMLCN"
-    },
-    {
       id: "news-publication-tmc",
       type: "news",
       category: "publication",

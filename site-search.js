@@ -45,15 +45,6 @@ const FALLBACK_SEARCH_INDEX = [
     textZh: "使命 价值观 打破边界 无限可能 强化学习 多智能体系统 机器人 具身智能"
   },
   {
-    title: "News: Multi-Agent Communication Paper Revision",
-    titleZh: "动态：多智能体通信论文大修",
-    url: "news/#news-publication-tmlcn",
-    category: "News",
-    categoryZh: "动态",
-    text: "xinren zhang machine learning in communications and networking major revision multi-agent communication protocols",
-    textZh: "张馨仁 大修 多智能体 通信协议 强化学习"
-  },
-  {
     title: "News: IEEE TMC Paper Accepted",
     titleZh: "动态：IEEE TMC 论文接收",
     url: "news/#news-publication-tmc",
