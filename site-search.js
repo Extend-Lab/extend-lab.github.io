@@ -1,7 +1,7 @@
 const FALLBACK_SEARCH_INDEX = [
   {
-    title: "News: Paper on Hierarchical Multi-Agent Communication Accepted by Findings of AAMAS 2027",
-    titleZh: "动态：分层多智能体通信论文获 Findings of AAMAS 2027 接收",
+    title: "News: Rongqi Lu and Xinren Zhang’s Paper Accepted by Findings of AAMAS 2027",
+    titleZh: "动态：Rongqi Lu 与张馨仁的合作论文被 Findings of AAMAS 2027 接收",
     url: "news/#news-publication-aamas-2027-findings",
     category: "News",
     categoryZh: "动态",

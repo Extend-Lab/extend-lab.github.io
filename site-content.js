@@ -6,16 +6,16 @@
       category: "publication",
       categoryLabel: "Publication",
       categoryLabelZh: "论文动态",
-      title: "Findings of AAMAS 2027 Accepts Paper on Hierarchical Multi-Agent Communication",
-      titleZh: "分层多智能体通信论文获 Findings of AAMAS 2027 接收",
+      title: "Rongqi Lu and Xinren Zhang’s Paper Accepted by Findings of AAMAS 2027",
+      titleZh: "Rongqi Lu 与张馨仁的合作论文被 Findings of AAMAS 2027 接收",
       bodyHtml:
-        "On <strong>22 December 2026</strong>, Findings of AAMAS 2027 accepted Learning Hierarchical Multi-Agent Communication from Decision Dependency, a paper by <strong>Rongqi Lu</strong> and <strong>Xinren Zhang</strong>.",
+        "<strong>Mr. Rongqi Lu</strong> and <strong>Ms. Xinren Zhang</strong>’s joint paper “Learning Hierarchical Multi-Agent Communication from Decision Dependency” was accepted for publication in the Findings of AAMAS 2027 on <strong>22 December 2026</strong>.",
       bodyHtmlZh:
-        "<strong>Rongqi Lu</strong> 与<strong>张馨仁</strong>合作撰写的论文《Learning Hierarchical Multi-Agent Communication from Decision Dependency》于 <strong>2026 年 12 月 22 日</strong>获 Findings of AAMAS 2027 接收。",
+        "<strong>Rongqi Lu</strong> 与<strong>张馨仁</strong>合作撰写的论文《Learning Hierarchical Multi-Agent Communication from Decision Dependency》于 <strong>2026 年 12 月 22 日</strong>被 Findings of AAMAS 2027 接收。",
       summaryHtml:
-        "<strong>Rongqi Lu</strong> and <strong>Xinren Zhang</strong> study how agents can learn hierarchical communication from decision dependencies.",
+        "“Learning Hierarchical Multi-Agent Communication from Decision Dependency” was accepted for publication in the Findings of AAMAS 2027.",
       summaryHtmlZh:
-        "<strong>Rongqi Lu</strong> 与<strong>张馨仁</strong>研究如何利用决策之间的依赖关系学习分层多智能体通信。",
+        "论文《Learning Hierarchical Multi-Agent Communication from Decision Dependency》被 Findings of AAMAS 2027 接收。",
       displayDate: "22 Dec 2026",
       displayDateZh: "2026年12月22日",
       sortDate: "2026-12-22",
