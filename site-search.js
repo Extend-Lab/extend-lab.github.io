@@ -1,5 +1,14 @@
 const FALLBACK_SEARCH_INDEX = [
   {
+    title: "News: Paper on Hierarchical Multi-Agent Communication Accepted by Findings of AAMAS 2027",
+    titleZh: "动态：分层多智能体通信论文获 Findings of AAMAS 2027 接收",
+    url: "news/#news-publication-aamas-2027-findings",
+    category: "News",
+    categoryZh: "动态",
+    text: "Rongqi Lu Xinren Zhang Learning Hierarchical Multi-Agent Communication from Decision Dependency Findings of AAMAS 2027 accepted 22 December 2026",
+    textZh: "Rongqi Lu 张馨仁 决策依赖 分层多智能体通信 Findings of AAMAS 2027 接收 2026年12月22日"
+  },
+  {
     title: "News: Sixi Cheng’s Paper Accepted by IEEE TMLCN",
     titleZh: "动态：成思希的多智能体协作论文被 IEEE TMLCN 接收",
     url: "news/#news-publication-tmlcn-sixi-accepted-2026",
